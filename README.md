@@ -42,8 +42,7 @@
   <tr>
     <td width="65%" valign="middle">
       <p>
-        Hey! I'm <b>Poojith Pagolu</b>, a passionate Computer Science student
-        interested in technology, software development and innovation.
+        Hey! I'm Poojith Pagolu, a passionate Computer Science student interested in technology, software development and innovation.
       </p>
 
       <ul>
@@ -71,7 +70,6 @@
     </td>
   </tr>
 </table>
-
 ---
 
 <!-- ===================== TECH STACK ===================== -->
