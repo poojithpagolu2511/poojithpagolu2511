@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/github/followers/poojithpagolu2511?label=Followers&style=for-the-badge&color=60A5FA&labelColor=1a1a1a" alt="GitHub Followers">
   <img src="https://img.shields.io/github/stars/poojithpagolu2511?label=Stars&style=for-the-badge&color=BFDBFE&labelColor=1a1a1a" alt="GitHub Stars">
   <img src="https://komarev.com/ghpvc/?username=poojithpagolu2511&label=Profile+Views&color=2563EB&style=for-the-badge" alt="Profile Views">
-</p><!-- ===================== ABOUT ME ===================== --><h2 align="center"> About Me</h2><table align="center" width="100%" border="0" cellpadding="12" cellspacing="0">
+</p><!-- ===================== ABOUT ME ===================== --><h2 align="center"> ABOUT ME</h2><table align="center" width="100%" border="0" cellpadding="12" cellspacing="0">
   <tr>
     <td width="65%" valign="middle" align="left">
       <p>Hey! I'm <b>Poojith Pagolu</b>, a passionate Computer Science student interested in technology, software development and innovation.</p>
