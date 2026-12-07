@@ -8,7 +8,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:60A5FA,50:BFDBFE,100:2563EB&height=220&section=header&text=POOJITH%20PAGOLU&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Tech%20Enthusiast%20%7C%20Lifelong%20Learner&descSize=16&descAlignY=58&animation=fadeIn">
   <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:BFDBFE,100:60A5FA&height=220&section=header&text=POOJITH%20PAGOLU&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Tech%20Enthusiast%20%7C%20Lifelong%20Learner&descSize=16&descAlignY=58&animation=fadeIn">
   <img width="100%" alt="Blue GitHub profile banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:60A5FA,50:BFDBFE,100:2563EB&height=220&section=header&text=POOJITH%20PAGOLU&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Tech%20Enthusiast%20%7C%20Lifelong%20Learner&descSize=16&descAlignY=58&animation=fadeIn">
-</picture><!-- ===================== INTRODUCTION ===================== --><h1 align="center">Hey there, I'm Poojith Pagolu 🥰</h1><h3 align="center">
+</picture><!-- ===================== INTRODUCTION ===================== --><h1 align="center">Hey there, I'm Poojith Pagolu ⚡</h1><h3 align="center">
   💗 Turning ideas into reality through code 💗
 </h3><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Computer+Science+Student+%F0%9F%8E%93;Aspiring+Software+Developer+%F0%9F%92%BB;Exploring+Data+Science+%26+Big+Data+%F0%9F%93%8A;Building+Projects+%26+Learning+Every+Day+%F0%9F%9A%80;Always+Curious%2C+Always+Creating+%E2%9C%A8" alt="Typing SVG">
@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/github/followers/poojithpagolu2511?label=Followers&style=for-the-badge&color=60A5FA&labelColor=1a1a1a" alt="GitHub Followers">
   <img src="https://img.shields.io/github/stars/poojithpagolu2511?label=Stars&style=for-the-badge&color=BFDBFE&labelColor=1a1a1a" alt="GitHub Stars">
   <img src="https://komarev.com/ghpvc/?username=poojithpagolu2511&label=Profile+Views&color=2563EB&style=for-the-badge" alt="Profile Views">
-</p><!-- ===================== ABOUT ME ===================== --><h2 align="center"> ABOUT ME</h2><table align="center" width="100%" border="0" cellpadding="12" cellspacing="0">
+</p><!-- ===================== ABOUT ME ===================== --><h2 align="center"> ABOUT ME ⭐ </h2><table align="center" width="100%" border="0" cellpadding="12" cellspacing="0">
   <tr>
     <td width="65%" valign="middle" align="left">
       <p>Hey! I'm <b>Poojith Pagolu</b>, a passionate Computer Science student interested in technology, software development and innovation.</p>
@@ -186,5 +186,5 @@ jobs:
     alt="Blue waving footer"
   >
 </p><p align="center">
-  <b>Made with 💗 by Poojith Pagolu</b>
+  <b>Made with 🎓 by Poojith Pagolu</b>
 </p>
